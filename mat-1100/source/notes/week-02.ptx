@@ -1,0 +1,264 @@
+<section xml:id="sec-week-02" label="sec-week-02">
+<title>Week 2</title>
+
+    <example xml:id="mixed-frac-context">
+        <title>The Context of a Mathematical Statement</title>
+        <statement>
+            <p>Consider the following two mathematical statements.</p>
+            <p>
+            (A) How many pounds is two thirds of a <m>2</m> lb bag of coffee beans? Because <md>
+                2\frac{2}{3} = 2 + \frac{2}{3} = \frac{6}{3} + \frac{2}{3} = \frac{8}{3}
+            </md>
+            it is eight thirds pounds.      
+            </p>
+            <p>
+            (B) How many many minutes is two and two thirds hours? Because <md>
+                2\frac{2}{3} = \frac{2}{1}\frac{2}{3} = \frac{2 \cdot 2}{1 \cdot 3} = \frac{4}{3}
+            </md>
+            it is <m>(4/3) \times 60 = 80</m> minutes.
+            </p>
+            <p>
+            Describe what is inaccurate about these two scenarios. What mistake was made and how could you fix it?
+            </p>
+        </statement>
+        <solution>
+            <p>In both cases, the mathematical expression <m>2\frac{2}{3}</m> is the starting point for determining the solution. However, the expression means two different things. In (A), the product of <m>2</m> with <m>\frac{2}{3}</m> is the way one should calculate the correct number of pounds. However, the mathematical work interprets <m>2\frac{2}{3}</m> as a mixed fraction. The situation is reversed in (B), where the mixed fraction is interpreted as multiplication.</p>
+            <p>
+            In isolation, the mathematics is correct. However, in the context of a real-world scenario, the mathematics is incorrect. The English and the mathematics work together to create meaning.
+            </p>
+        </solution>
+    </example>
+
+    <worksheet xml:id="ws-fraction-addition-and-subtraction" label="ws-fraction-addition-and-subtraction">
+        <title>Fraction Addition and Subtraction</title>
+	    <introduction>
+        <p>
+        To add or subtract fractional quantities, they must have the same denominator or referent unit. Then the sum is a fraction with the total number of parts and the common denominator. For example,
+        <md>
+            \frac{3}{10} + \frac{1}{5} = \frac{3}{10} + \frac{2}{10} = \frac{5}{10}
+        </md>
+        </p>
+        <p>
+        Write each mathematical expression as a single fraction that represents the same quantity.
+        </p>
+        </introduction>
+
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{1}{5} + \frac{3}{5}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>2\frac{1}{11} + 3\frac{5}{11}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{4}{7} + \frac{6}{7}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>5\frac{4}{5} + 4\frac{3}{5}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{1}{4} + \frac{3}{8}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>3\frac{4}{5} + 5\frac{1}{15}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{1}{3} + \frac{5}{6}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>4\frac{4}{7} + 5\frac{25}{28}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{1}{5} + \frac{3}{7}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>2\frac{1}{5} + 3\frac{3}{4}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>\frac{2}{3} + \frac{3}{5}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0.25in">
+            <statement>
+            <p>
+                <m>4\frac{2}{3} + 5\frac{3}{4}</m>
+            </p>
+            </statement>
+        </exercise>
+        <exercise workspace="0cm">
+            <statement>
+            <p>
+                Repeat each exercise with subtraction of the two fraction instead of addition.
+            </p>
+            </statement>
+        </exercise>
+    </worksheet>
+
+
+    <worksheet xml:id="ws-fraction-multiplication-and-division" label="ws-fraction-multiplication-and-division">
+    <title>Fraction Multiplication and Division</title>
+	<introduction>
+        <p>
+        The product of two fractions is a fraction whose numerator is the product of the two numerators and whose denominator is the product of the two denominators. For example,
+        <md>
+            \frac{2}{3} \times \frac{3}{4} = \frac{6}{12}
+        </md>
+        The quotient of two fractions is the product of the first by the reciprocal of the second. For example,
+        <md>
+            \frac{2}{3} \div \frac{3}{4} = \frac{2}{3} \times \frac{4}{3} = \frac{8}{9}
+        </md>
+        </p>
+        <p>
+        Write each mathematical expression as a single fraction that represents the same quantity.
+        </p>
+    </introduction>
+
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{1}{3} \times \frac{2}{5}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>3 \times \frac{2}{5}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{5}{6} \times \frac{9}{10}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{3}{4} \div \frac{2}{5}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{3}{4} \div 5</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>5 \div \frac{3}{4}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{5}{6} \div \frac{9}{10}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{7}{4} \times \frac{3}{2}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>\frac{7}{4} \div \frac{3}{2}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>1\frac{1}{2} \times \frac{3}{4}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>1\frac{1}{2} \div \frac{3}{4}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>2 \frac{1}{3} \times 1 \frac{1}{5}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>2\frac{1}{3} \div 1\frac{1}{5}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0.25in">
+        <statement>
+        <p>
+            <m>3\frac{3}{4} \div 2\frac{1}{2}</m>
+        </p>
+        </statement>
+    </exercise>
+    <exercise workspace="0cm">
+        <statement>
+        <p>
+            Repeat each exercise with multiplication replaced by division and division replaced by multiplication.
+        </p>
+        </statement>
+    </exercise>
+    </worksheet>
+</section>

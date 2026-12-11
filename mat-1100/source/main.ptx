@@ -6,12 +6,13 @@
   <xi:include href="./docinfo.ptx" />
   <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
   <book>
-    <title>Course Name (change me)</title>
-
-    <subtitle>MATH xxx Semester 20xx</subtitle>
+    <title>Mathematical Fundamentals</title>
+    <subtitle>MATH 1100 Fall 2026</subtitle>
 
     <!-- Optional: include frontmatter with author info and date -->
     <xi:include href="./frontmatter.ptx" />
+
+    
 
     <chapter xml:id="course-documents">
       <title>Course Documents</title>
@@ -30,6 +31,9 @@
           They are not a substitute for attending class and not a substitute for reading the textbook.
         </p>
       </introduction>
+
+      <xi:include href="./notes/week-01.ptx" />
+      <xi:include href="./notes/week-02.ptx" />
 
       <xi:include href="./notes/week01.ptx"/>
       <xi:include href="./notes/week02.ptx"/>
