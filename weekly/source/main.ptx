@@ -69,5 +69,19 @@
 
     <!-- Include additional chapters for other categories -->
 
+    <backmatter>
+      <references xml:id="refs-main">
+        <biblio type="raw" xml:id="prealgebra">
+          College of the Redwoods, Department of Mathematics (2009). <pubtitle>Prealgebra</pubtitle>.
+        </biblio>
+
+        <biblio type="raw" xml:id="elem-algebra">
+          L. Marecek, M. Anthony-Smith, and A. Mathis (2020). <pubtitle>Elementary Algebra</pubtitle>. 2e.
+        </biblio>
+      </references>
+    </backmatter>
+
     </book>
+
+    
   </pretext>
